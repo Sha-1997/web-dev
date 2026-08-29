@@ -16,8 +16,7 @@ declare global {
 }
 
 const API_URL =
-  process.env.NEXT_PUBLIC_API_URL ||
-  'https://dev.api.ecosystem.jovianex.com';
+  process.env.NEXT_PUBLIC_API_URL ;
 
 const API_BASE_URL = `${API_URL}/api/v1`;
 

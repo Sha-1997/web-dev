@@ -6,8 +6,7 @@ import { useRouter } from 'next/navigation';
 import { apiFetch } from '@/app/utils/apiFetch';
 
 const API_BASE_URL =
-  process.env.NEXT_PUBLIC_API_BASE_URL ||
-  'https://dev.api.ecosystem.jovianex.com';
+  process.env.NEXT_PUBLIC_API_URL ;
 
 export default function LoginPage() {
   const router = useRouter();

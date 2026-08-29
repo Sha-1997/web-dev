@@ -473,8 +473,7 @@ export default function CandidatePortal() {
   const getApiBaseUrl = useCallback(() => {
     return (
       process.env.NEXT_PUBLIC_API_URL ||
-      process.env.NEXT_PUBLIC_API_BASE_URL ||
-      'https://dev.api.ecosystem.jovianex.com'
+      process.env.NEXT_PUBLIC_API_URL ;
     ).replace(/\/$/, '');
   }, []);
 
